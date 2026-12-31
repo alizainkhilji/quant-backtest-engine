@@ -1,0 +1,13 @@
+{
+  "name": "quant-backtest-engine",
+  "version": "1.0.0",
+  "description": "Event-driven backtesting engine with technical indicators, strategies and risk metrics",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "license": "MIT",
+  "author": "Ali Zain"
+}
